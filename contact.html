@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BTS SIO – Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="index.html">BTS <span>SIO</span></a>
+      <button id="burger" aria-label="Menu">☰</button>
+      <div class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="options.html">Les options</a>
+        <a class="active" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Une question ?</h1>
+    <p>Écris-nous, on te répondra avec plaisir.</p>
+  </div>
+
+  <section>
+    <form id="form-contact">
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="5" required></textarea>
+      <p><button class="btn" type="submit">Envoyer</button></p>
+      <p id="message-retour"></p>
+    </form>
+  </section>
+
+  <footer>© 2026 – Site vitrine réalisé dans le cadre du BTS SIO</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
